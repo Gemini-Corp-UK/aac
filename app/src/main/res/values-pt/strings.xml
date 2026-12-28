@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- App Name -->
-    <string name="app_name">none</string>
+    <string name="app_name">Without Words</string>
 
     <!-- Welcome / Language Selection -->
-    <string name="welcome_title">Bem-vindo ao None</string>
-    <string name="welcome_subtitle"></string>
+    <string name="welcome_title">Bem-vindo ao Without Words</string>
+    <string name="welcome_subtitle">Communication beyond speech.</string>
     <string name="continue_button">Continuar</string>
 
     <!-- Main Screen -->
@@ -118,4 +118,7 @@
     <string name="section_image">Imagem</string>
     <string name="section_sound">Som</string>
     <string name="page_n">Página %1$d de %2$d</string>
+    <string name="about_section_title">Sobre</string>
+    <string name="about_body">Without Words é uma versão modificada do app None AAC. Communication beyond speech. Trabalho original Copyright © 2023-2025 Guillermo Quinteros. Licença GNU GPL v3.</string>
+    <string name="about_version">Versão %1$s</string>
 </resources>

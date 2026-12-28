@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Same palette as Shusher (its sister app); None's accent is the green of its icon. -->
-    <color name="bg">#FFF4E0</color>       <!-- warm cream -->
+    <!-- Without Words brand palette -->
+    <color name="bg">#F5F5F0</color>
     <color name="card">#FFFFFF</color>
-    <color name="ink">#33303F</color>      <!-- text and outlines -->
-    <color name="muted">#6E6A7C</color>
-    <color name="calm">#4E9A06</color>     <!-- main action: AA for large bold text on white -->
-    <color name="leaf">#72C604</color>     <!-- None's icon green: details -->
-    <color name="sprout">#E3F5CF</color>   <!-- pale green: selected/secondary fills -->
-    <color name="warm">#E8684A</color>     <!-- destructive / edit mode -->
-    <color name="track">#F6EAD3</color>
+    <color name="ink">#292D30</color>
+    <color name="muted">#5C6366</color>
+    <color name="calm">#508B80</color>
+    <color name="leaf">#6AA89C</color>
+    <color name="sprout">#D7E6E3</color>
+    <color name="warm">#E8684A</color>
+    <color name="track">#E8E8E2</color>
 
     <!-- Material 3 roles, mapped onto the palette above -->
     <color name="md_theme_primary">@color/calm</color>

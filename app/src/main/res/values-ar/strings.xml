@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- App Name -->
-    <string name="app_name">none</string>
+    <string name="app_name">Without Words</string>
 
     <!-- Main Screen -->
     <string name="button_1">زر 1</string>
@@ -61,8 +61,8 @@
     <string name="import_done">تم استيراد البيانات</string>
     <string name="backup_error">خطأ في النسخ الاحتياطي: %1$s</string>
     <string name="import_confirm">سيؤدي الاستيراد إلى استبدال جميع الأزرار الحالية. هل تريد المتابعة؟</string>
-    <string name="welcome_subtitle"></string>
-    <string name="welcome_title">مرحبًا بك في None</string>
+    <string name="welcome_subtitle">Communication beyond speech.</string>
+    <string name="welcome_title">مرحبًا بك في Without Words</string>
     <string name="continue_button">متابعة</string>
     <string name="add_button">إضافة زر</string>
     <string name="delete_button">حذف الزر</string>
@@ -111,4 +111,7 @@
     <string name="section_image">الصورة</string>
     <string name="section_sound">الصوت</string>
     <string name="page_n">الصفحة %1$d من %2$d</string>
+    <string name="about_section_title">حول التطبيق</string>
+    <string name="about_body">Without Words نسخة معدلة من تطبيق None AAC. Communication beyond speech. العمل الأصلي حقوق النشر © 2023-2025 Guillermo Quinteros. مرخص بموجب GNU GPL v3.</string>
+    <string name="about_version">الإصدار %1$s</string>
 </resources>

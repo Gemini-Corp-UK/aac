@@ -1,4 +1,4 @@
-None est un tableau de communication simple (CAA) pour les enfants autistes non verbaux et les familles qui les accompagnent. Votre enfant touche l'image de ce qu'il veut et la tablette le dit à voix haute, avec la voix de quelqu'un qu'il aime.
+Without Words est un tableau de communication simple (CAA) pour les enfants autistes non verbaux et les familles qui les accompagnent. Votre enfant touche l'image de ce qu'il veut et la tablette le dit à voix haute, avec la voix de quelqu'un qu'il aime.
 
 COMMENT ÇA MARCHE
 • Prenez en photo son verre, son repas ou son endroit préféré, ou choisissez une image dans la galerie.
@@ -17,6 +17,6 @@ POUR LES FAMILLES, LES AIDANTS ET LES THÉRAPEUTES
 • Interface en 9 langues ; voix d'exemple en français, anglais, espagnol, portugais et allemand.
 
 CONFIDENTIALITÉ
-None n'a même pas accès à internet. Les photos et les enregistrements restent sur l'appareil. Pas de compte, pas de publicité, pas de pistage.
+Without Words n'a même pas accès à internet. Les photos et les enregistrements restent sur l'appareil. Pas de compte, pas de publicité, pas de pistage.
 
 Gratuite et open source : github.com/gmoqa/none

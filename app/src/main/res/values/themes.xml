@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Same look as Shusher, None's sister app: warm cream, white cards with a thick ink outline,
-         chunky pill buttons and the rounded Nunito font. -->
-    <style name="Base.Theme.None" parent="Theme.Material3.Light.NoActionBar">
+    <!-- Without Words: brand background, white cards with a thick ink outline,
+         chunky pill buttons and the rounded Nunito font already bundled under the OFL. -->
+    <style name="Base.Theme.WithoutWords" parent="Theme.Material3.Light.NoActionBar">
         <item name="colorPrimary">@color/md_theme_primary</item>
         <item name="colorOnPrimary">@color/md_theme_on_primary</item>
         <item name="colorPrimaryContainer">@color/md_theme_primary_container</item>
@@ -54,17 +54,19 @@
         <item name="materialAlertDialogTheme">@style/ThemeOverlay.App.Dialog</item>
     </style>
 
-    <style name="Theme.None" parent="Base.Theme.None" />
+    <style name="Theme.WithoutWords" parent="Base.Theme.WithoutWords" />
 
-    <style name="Theme.None.Fullscreen" parent="Theme.None">
+    <style name="Theme.WithoutWords.Fullscreen" parent="Theme.WithoutWords">
         <item name="android:windowFullscreen">true</item>
         <item name="android:windowContentOverlay">@null</item>
     </style>
 
-    <!-- Launcher trampoline: no UI of its own, just the cream window while it routes. -->
-    <style name="Theme.None.Launcher" parent="Theme.None">
+    <!-- Branded splash while the launcher routes to language selection or the board. -->
+    <style name="Theme.WithoutWords.Launcher" parent="Theme.WithoutWords">
         <item name="android:windowNoTitle">true</item>
         <item name="android:windowSplashScreenBackground" tools:targetApi="s">@color/bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="s">@mipmap/ic_launcher_foreground</item>
+        <item name="android:windowSplashScreenIconBackgroundColor" tools:targetApi="s">@color/bg</item>
     </style>
 
     <!-- ============ TYPOGRAPHY ============ -->

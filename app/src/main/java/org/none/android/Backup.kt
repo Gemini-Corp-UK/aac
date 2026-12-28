@@ -16,7 +16,7 @@ object Backup {
     private const val BASE_ENTRY = "none-backup-base.txt"
     private const val CONFIG_FILE = "button_configs.json"
 
-    // Only None's own data; filesDir also holds files written by libraries (e.g. profileinstaller).
+    // Only this app's own data; filesDir also holds files written by libraries (e.g. profileinstaller).
     private fun dataFiles(root: File) = listOf(File(root, CONFIG_FILE), File(root, "images"), File(root, "audio"))
 
     fun export(context: Context, uri: Uri) {
@@ -54,7 +54,7 @@ object Backup {
                 target.outputStream().use { zip.copyTo(it) }
             }
         }
-        val base = oldBase ?: throw IOException("Not a None backup")
+        val base = oldBase ?: throw IOException("Not a Without Words backup")
         if (!File(staging, CONFIG_FILE).exists()) throw IOException("Backup has no $CONFIG_FILE")
 
         dataFiles(root).forEach { it.deleteRecursively() }
