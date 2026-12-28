@@ -106,7 +106,11 @@
     <string name="section_image">画像</string>
     <string name="section_sound">音声</string>
     <string name="page_n">%1$d / %2$d ページ</string>
-    <string name="about_section_title">このアプリについて</string>
-    <string name="about_body">Without Words は None AAC アプリの改変版です。Communication beyond speech. 原著作物 Copyright © 2023-2025 Guillermo Quinteros。GNU GPL v3 でライセンスされています。</string>
-    <string name="about_version">バージョン %1$s</string>
+    <string name="about_section_title">Without Words</string>
+    <string name="about_body">Communication beyond speech.
+
+Without Words is designed to empower individuals to express themselves, connect with others and develop greater independence in everyday life.
+
+We believe everyone deserves the opportunity to be heard, understood and included, with or without words.</string>
+    <string name="about_version">Version %1$s</string>
 </resources>

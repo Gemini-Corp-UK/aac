@@ -111,7 +111,11 @@
     <string name="section_image">الصورة</string>
     <string name="section_sound">الصوت</string>
     <string name="page_n">الصفحة %1$d من %2$d</string>
-    <string name="about_section_title">حول التطبيق</string>
-    <string name="about_body">Without Words نسخة معدلة من تطبيق None AAC. Communication beyond speech. العمل الأصلي حقوق النشر © 2023-2025 Guillermo Quinteros. مرخص بموجب GNU GPL v3.</string>
-    <string name="about_version">الإصدار %1$s</string>
+    <string name="about_section_title">Without Words</string>
+    <string name="about_body">Communication beyond speech.
+
+Without Words is designed to empower individuals to express themselves, connect with others and develop greater independence in everyday life.
+
+We believe everyone deserves the opportunity to be heard, understood and included, with or without words.</string>
+    <string name="about_version">Version %1$s</string>
 </resources>
