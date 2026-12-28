@@ -1,6 +1,6 @@
 # Developer Documentation
 
-Technical documentation for building and contributing to None.
+Technical documentation for building and contributing to Without Words, a modified version of None.
 
 ## Tech Stack
 

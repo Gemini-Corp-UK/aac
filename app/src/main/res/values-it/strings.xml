@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- App Name -->
-    <string name="app_name">none</string>
+    <string name="app_name">Without Words</string>
 
     <!-- Main Screen -->
     <string name="button_1">Pulsante 1</string>
@@ -61,8 +61,8 @@
     <string name="import_done">Dati importati</string>
     <string name="backup_error">Errore di backup: %1$s</string>
     <string name="import_confirm">L\'importazione sostituisce tutti i pulsanti attuali. Continuare?</string>
-    <string name="welcome_subtitle"></string>
-    <string name="welcome_title">Benvenuto in None</string>
+    <string name="welcome_subtitle">Communication beyond speech.</string>
+    <string name="welcome_title">Benvenuto in Without Words</string>
     <string name="continue_button">Continua</string>
     <string name="add_button">Aggiungi pulsante</string>
     <string name="delete_button">Elimina pulsante</string>
@@ -108,4 +108,11 @@
     <string name="section_image">Immagine</string>
     <string name="section_sound">Suono</string>
     <string name="page_n">Pagina %1$d di %2$d</string>
+    <string name="about_section_title">Without Words</string>
+    <string name="about_body">"Communication beyond speech.
+
+Without Words is designed to empower individuals to express themselves, connect with others and develop greater independence in everyday life.
+
+We believe everyone deserves the opportunity to be heard, understood and included, with or without words."</string>
+    <string name="about_version">Version %1$s</string>
 </resources>

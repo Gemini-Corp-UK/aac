@@ -180,7 +180,7 @@ class SettingsActivity : AppCompatActivity() {
     // RecyclerView Adapter
     inner class SettingsAdapter : RecyclerView.Adapter<SettingsAdapter.SettingViewHolder>() {
 
-        private val items = listOf("edit_mode", "backup", "language")
+        private val items = listOf("edit_mode", "backup", "language", "about")
 
         override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): SettingViewHolder {
             val view = LayoutInflater.from(parent.context).inflate(R.layout.item_settings_card, parent, false)
@@ -205,6 +205,7 @@ class SettingsActivity : AppCompatActivity() {
                     "edit_mode" -> setupEditModeCard()
                     "backup" -> setupBackupCard()
                     "language" -> setupLanguageCard()
+                    "about" -> setupAboutCard()
                 }
             }
 
@@ -221,9 +222,28 @@ class SettingsActivity : AppCompatActivity() {
                 tvEmoji.text = "⇅"
                 tvTitle.text = getString(R.string.backup_section_title)
                 contentContainer.addView(pill(getString(R.string.export_data), filled = true) {
-                    exportLauncher.launch("none-backup.zip")
+                    exportLauncher.launch("without-words-backup.zip")
                 })
                 contentContainer.addView(pill(getString(R.string.import_data)) { confirmImport() })
+            }
+
+            private fun setupAboutCard() {
+                tvEmoji.text = "◎"
+                tvTitle.text = getString(R.string.about_section_title)
+                contentContainer.addView(TextView(itemView.context).apply {
+                    text = getString(R.string.about_version, BuildConfig.VERSION_NAME)
+                    setTextColor(getColor(R.color.ink))
+                    textSize = 16f
+                    typeface = resources.getFont(R.font.nunito_regular)
+                    setPadding(0, (8 * resources.displayMetrics.density).toInt(), 0, 0)
+                })
+                contentContainer.addView(TextView(itemView.context).apply {
+                    text = getString(R.string.about_body)
+                    setTextColor(getColor(R.color.muted))
+                    textSize = 15f
+                    typeface = resources.getFont(R.font.nunito_regular)
+                    setPadding(0, (8 * resources.displayMetrics.density).toInt(), 0, 0)
+                })
             }
 
             private fun setupLanguageCard() {

@@ -15,6 +15,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "None"
+rootProject.name = "WithoutWords"
 include ':app'
 include ':shared'

@@ -1,16 +1,18 @@
 <p align="center">
-  <img src="app/src/main/assets/images/logo.png" alt="None Logo" width="300">
+  <img src="app/src/main/assets/images/logo.png" alt="Without Words logo" width="300">
 </p>
 
-# None - Simple Communication for Non-Verbal People
+# Without Words - Communication beyond speech.
 
 A Multiplatform AAC (Augmentative and Alternative Communication) app. Free and open source, forever.
 
-**Website**: [https://noneapp.org](https://noneapp.org)
+This Android application is a modified version of None, originally created by Guillermo Quinteros.
 
-## What is None?
+**Website of the original project**: [https://noneapp.org](https://noneapp.org)
 
-None helps non-verbal people communicate through customizable boards with images and audio. Simple, effective, and always free.
+## What is Without Words?
+
+Without Words helps non-verbal people communicate through customizable boards with images and audio. Simple, effective, and always free.
 
 ## Features
 

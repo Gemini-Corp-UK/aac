@@ -1,4 +1,4 @@
-None is a simple communication board (AAC) for non-verbal autistic children and the families who support them. Your child taps the picture of what they want and the tablet says it out loud, in the voice of someone they love.
+Without Words is a simple communication board (AAC) for non-verbal autistic children and the families who support them. Your child taps the picture of what they want and the tablet says it out loud, in the voice of someone they love.
 
 HOW IT WORKS
 • Take a photo of their cup, their food or their favorite place, or pick one from the gallery.
@@ -17,6 +17,6 @@ FOR FAMILIES, CAREGIVERS AND THERAPISTS
 • Interface in 9 languages; example voices in English, Spanish, Portuguese, French and German.
 
 PRIVACY
-None doesn't even have internet access. Photos and recordings stay on the device. No accounts, no ads, no tracking.
+Without Words doesn't even have internet access. Photos and recordings stay on the device. No accounts, no ads, no tracking.
 
 Free and open source: github.com/gmoqa/none
